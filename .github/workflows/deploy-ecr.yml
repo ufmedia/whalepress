@@ -40,7 +40,7 @@ jobs:
           ref: v${{ inputs.version }}
 
       # Uses OIDC when AWS_ROLE_ARN is set, otherwise the access key secrets.
-      - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
+      - uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           aws-region: ${{ vars.AWS_REGION }}
           role-to-assume: ${{ vars.AWS_ROLE_ARN }}
